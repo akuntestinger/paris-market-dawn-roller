@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/akuntestinger/paris-market-dawn-roller/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 [![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/akuntestinger/paris-market-dawn-roller/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
-Entry for The Coco Mademoiselle Copycat Perfume Recipe Contest on make.fun: an inspired-by 10ml roller perfume recipe using small, easy-to-buy fragrance and essential oils — no scale, heat, or alcohol needed.
+Entry for The Coco Mademoiselle Copycat Perfume Recipe Contest on make.fun: Paris Market Dawn, an inspired-by 10ml roller perfume recipe using small, easy-to-buy skin-safe fragrance and essential oils — no scale, heat, or alcohol needed. The program writes the 799-character recipe to `/output/entry.txt`.
 
 ## Recipe
 
